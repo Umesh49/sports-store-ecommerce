@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sports Store | Register</title>
+  <link rel="stylesheet" href="./styles/theme.css">
+</head>
+<body>
+  <header class="ss-header" role="banner">
+    <div class="ss-container ss-header-inner">
+      <a class="ss-logo" href="index.html">
+        <span class="ss-logo-mark" aria-hidden="true">SS</span>
+        <span>Sports Store</span>
+      </a>
+      <nav class="ss-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <div class="ss-header-actions">
+        <a class="ss-button ss-button-ghost" href="login.html">Login</a>
+        <a class="ss-button ss-button-primary" href="register.html">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="ss-container ss-section">
+    <div class="auth-container">
+      <div class="ss-card">
+        <div class="ss-card-body register-card-body">
+          <div class="register-header">
+            <h1 class="page-title">Create Your Account</h1>
+            <p class="ss-text-muted">Join thousands of athletes shopping with us</p>
+          </div>
+
+          <form action="#" method="post" class="ss-form">
+            <div class="ss-form-row ss-form-row-2">
+              <div>
+                <label class="ss-label" for="first_name">First name *</label>
+                <input id="first_name" class="ss-input" type="text" placeholder="John" required autocomplete="given-name">
+              </div>
+              <div>
+                <label class="ss-label" for="last_name">Last name *</label>
+                <input id="last_name" class="ss-input" type="text" placeholder="Smith" required autocomplete="family-name">
+              </div>
+            </div>
+
+            <div class="ss-form-row">
+              <label class="ss-label" for="reg_email">Email address *</label>
+              <input id="reg_email" class="ss-input" type="email" placeholder="you@example.com" required autocomplete="email">
+            </div>
+
+            <div class="ss-form-row">
+              <label class="ss-label" for="reg_password">Password *</label>
+              <input id="reg_password" class="ss-input" type="password" placeholder="At least 8 characters" required autocomplete="new-password" minlength="8">
+              <p class="password-hint">Must be at least 8 characters with a mix of letters and numbers</p>
+            </div>
+
+            <div class="ss-form-row">
+              <label class="ss-label" for="confirm_password">Confirm password *</label>
+              <input id="confirm_password" class="ss-input" type="password" placeholder="Re-enter your password" required autocomplete="new-password" minlength="8">
+            </div>
+
+            <div class="ss-form-row">
+              <label class="ss-checkbox-label">
+                <input type="checkbox" required>
+                <span>I agree to the <a href="#" class="auth-link">Terms of Service</a> and <a href="#" class="auth-link">Privacy Policy</a></span>
+              </label>
+            </div>
+
+            <button class="ss-button ss-button-primary ss-button-full" type="submit">
+              Create Account
+            </button>
+          </form>
+
+          <hr class="ss-divider">
+
+          <p class="ss-text-muted auth-footer-text">
+            Already have an account? <a href="login.html" class="auth-link">Sign in</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="ss-footer">
+    <div class="ss-container ss-footer-inner">
+      <p class="ss-text-muted">© 2025 Sports Store.</p>
+      <nav class="ss-nav" aria-label="Footer">
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

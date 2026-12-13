@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sports Store | Products</title>
+  <link rel="stylesheet" href="./styles/theme.css">
+</head>
+<body>
+   <header class="ss-header" role="banner">
+    <div class="ss-container ss-header-inner">
+      <a class="ss-logo" href="index.html">
+        <span class="ss-logo-mark" aria-hidden="true">SS</span>
+        <span>Sports Store</span>
+      </a>
+      <nav class="ss-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <div class="ss-header-actions">
+        <a class="ss-button ss-button-ghost" href="login.html">Login</a>
+        <a class="ss-button ss-button-primary" href="register.html">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="ss-container ss-section">
+    <nav class="ss-breadcrumbs" aria-label="Breadcrumbs">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">/</span>
+      <span>Products</span>
+    </nav>
+
+    <div class="page-header">
+      <h1 class="page-title">All Products</h1>
+      <p class="ss-text-muted">Browse our complete collection of sports equipment and apparel</p>
+    </div>
+
+    <div class="search-toolbar">
+      <div class="ss-card">
+        <div class="ss-card-body toolbar-body">
+          <form role="search" class="toolbar-form" id="search-form">
+            <div class="toolbar-controls">
+              <div class="form-control">
+                <label class="ss-label" for="q">Search products</label>
+                <input id="q" class="ss-input" type="search" placeholder="Search by name or keyword...">
+              </div>
+              <div class="form-control">
+                <label class="ss-label" for="category">Category</label>
+                <select id="category" aria-label="Category" class="ss-select">
+                  <option value="">All Categories</option>
+                  <option>Running</option>
+                  <option>Football</option>
+                  <option>Basketball</option>
+                  <option>Tennis</option>
+                  <option>Gym & Fitness</option>
+                  <option>Apparel</option>
+                </select>
+              </div>
+              <div class="form-control">
+                <label class="ss-label" for="sort">Sort by</label>
+                <select id="sort" aria-label="Sort" class="ss-select">
+                  <option value="featured">Featured</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="name-asc">Name: A-Z</option>
+                </select>
+              </div>
+            </div>
+            <div class="toolbar-actions">
+              <button class="ss-button ss-button-primary" type="submit">Apply</button>
+              <button class="ss-button ss-button-ghost" type="reset">Clear</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="products-info">
+      <span class="ss-text-muted">Showing 12 of 48 products</span>
+    </div>
+
+    <div class="ss-products-layout">
+      <aside class="ss-filters" aria-labelledby="filter-heading">
+        <div class="ss-card">
+          <div class="ss-card-body filters-body">
+            <h2 id="filter-heading" class="filters-title">Filters</h2>
+            <form class="filters-form">
+              <div class="filter-group">
+                <label class="ss-label">Size</label>
+                <div class="filter-options">
+                  <label class="filter-option"><input type="checkbox"> XS</label>
+                  <label class="filter-option"><input type="checkbox"> S</label>
+                  <label class="filter-option"><input type="checkbox"> M</label>
+                  <label class="filter-option"><input type="checkbox"> L</label>
+                  <label class="filter-option"><input type="checkbox"> XL</label>
+                  <label class="filter-option"><input type="checkbox"> XXL</label>
+                </div>
+              </div>
+
+              <div class="filter-group">
+                <label class="ss-label">Brand</label>
+                <div class="filter-options">
+                  <label class="filter-option"><input type="checkbox"> Nike</label>
+                  <label class="filter-option"><input type="checkbox"> Adidas</label>
+                  <label class="filter-option"><input type="checkbox"> Puma</label>
+                  <label class="filter-option"><input type="checkbox"> Under Armour</label>
+                </div>
+              </div>
+
+              <div class="filter-actions">
+                <button class="ss-button ss-button-primary filter-btn" type="submit">Apply Filters</button>
+                <button class="ss-button ss-button-ghost filter-btn" type="reset">Reset</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </aside>
+
+      <section aria-label="Product grid">
+        <div class="ss-grid ss-grid-4">
+          <a class="ss-card product-card" href="product.html">
+            <div class="ss-card-media">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop&q=80" alt="Velocity Run Shoe" />
+            </div>
+            <div class="ss-card-body">
+              <h3 class="ss-card-title">Velocity Run Shoe</h3>
+              <div class="ss-card-text">Running • Sizes 6–12</div>
+              <div class="ss-price">£89.99</div>
+            </div>
+          </a>
+
+          <a class="ss-card product-card" href="product.html">
+            <div class="ss-card-media">
+              <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=400&h=300&fit=crop&q=80" alt="GripX Football" />
+            </div>
+            <div class="ss-card-body">
+              <h3 class="ss-card-title">GripX Football</h3>
+              <div class="ss-card-text">Football • Size 5</div>
+              <div class="ss-price">£24.99</div>
+            </div>
+          </a>
+
+          <a class="ss-card product-card" href="product.html">
+            <div class="ss-card-media">
+              <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop&q=80" alt="Performance Tee" />
+            </div>
+            <div class="ss-card-body">
+              <h3 class="ss-card-title">Performance Tee</h3>
+              <div class="ss-card-text">Apparel • XS–XXL</div>
+              <div class="ss-price">£25.00</div>
+            </div>
+          </a>
+
+          <a class="ss-card product-card" href="product.html">
+            <div class="ss-card-media">
+              <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=400&h=300&fit=crop&q=80" alt="SpeedRunner 2" />
+            </div>
+            <div class="ss-card-body">
+              <h3 class="ss-card-title">SpeedRunner 2</h3>
+              <div class="ss-card-text">Running • Sizes 6–12</div>
+              <div class="ss-price">£99.00</div>
+            </div>
+          </a>
+
+          <a class="ss-card product-card" href="product.html">
+            <div class="ss-card-media">
+              <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=300&fit=crop&q=80" alt="Gym Gloves" />
+            </div>
+            <div class="ss-card-body">
+              <h3 class="ss-card-title">Gym Gloves</h3>
+              <div class="ss-card-text">Accessories • S–L</div>
+              <div class="ss-price">£18.00</div>
+            </div>
+          </a>
+
+          <a class="ss-card product-card" href="product.html">
+            <div class="ss-card-media">
+              <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=300&fit=crop&q=80" alt="Training Shorts" />
+            </div>
+            <div class="ss-card-body">
+              <h3 class="ss-card-title">Training Shorts</h3>
+              <div class="ss-card-text">Apparel • S–XL</div>
+              <div class="ss-price">£29.00</div>
+            </div>
+          </a>
+
+          <a class="ss-card product-card" href="product.html">
+            <div class="ss-card-media">
+              <img src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=400&h=300&fit=crop&q=80" alt="Tennis Racket Pro" />
+            </div>
+            <div class="ss-card-body">
+              <h3 class="ss-card-title">Tennis Racket Pro</h3>
+              <div class="ss-card-text">Tennis • 300g</div>
+              <div class="ss-price">£129.00</div>
+            </div>
+          </a>
+
+          <a class="ss-card product-card" href="product.html">
+            <div class="ss-card-media">
+              <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&h=300&fit=crop&q=80" alt="Yoga Mat Premium" />
+            </div>
+            <div class="ss-card-body">
+              <h3 class="ss-card-title">Yoga Mat Premium</h3>
+              <div class="ss-card-text">Fitness • 6mm Thick</div>
+              <div class="ss-price">£39.00</div>
+            </div>
+          </a>
+
+          <a class="ss-card product-card" href="product.html">
+            <div class="ss-card-media">
+              <img src="https://images.unsplash.com/photo-1523294587484-bae6cc870010?w=400&h=300&fit=crop&q=80" alt="Water Bottle Pro" />
+            </div>
+            <div class="ss-card-body">
+              <h3 class="ss-card-title">Water Bottle Pro</h3>
+              <div class="ss-card-text">Accessories • 750ml</div>
+              <div class="ss-price">£19.99</div>
+            </div>
+          </a>
+        </div>
+
+        <div class="ss-pagination" aria-label="Pagination">
+          <button class="ss-button ss-button-ghost" aria-label="Previous page">Prev</button>
+          <button class="ss-button ss-button-primary" aria-current="page">1</button>
+          <button class="ss-button ss-button-ghost">2</button>
+          <button class="ss-button ss-button-ghost">3</button>
+          <button class="ss-button ss-button-ghost" aria-label="Next page">Next</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="ss-footer">
+    <div class="ss-container ss-footer-inner">
+      <p class="ss-text-muted">© 2025 Sports Store.</p>
+      <nav class="ss-nav" aria-label="Footer">
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

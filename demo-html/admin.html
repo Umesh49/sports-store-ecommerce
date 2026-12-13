@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sports Store | Admin</title>
+  <link rel="stylesheet" href="./styles/theme.css">
+</head>
+
+<body>
+  <header class="ss-header" role="banner">
+    <div class="ss-container ss-header-inner">
+      <a class="ss-logo" href="index.html">
+        <span class="ss-logo-mark" aria-hidden="true">SS</span>
+        <span>Sports Store</span>
+      </a>
+      <nav class="ss-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <div class="ss-header-actions">
+        <a class="ss-button ss-button-ghost" href="login.html">Login</a>
+        <a class="ss-button ss-button-primary" href="register.html">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="ss-container ss-section">
+    <div class="stack-lg">
+      <div class="page-header">
+        <div class="header-content">
+          <h1 class="page-title">Product Catalogue Management</h1>
+          <p class="ss-text-muted ss-text-lg">Add, update, or remove products from the store inventory</p>
+        </div>
+      </div>
+
+      <div class="ss-grid ss-grid-4">
+        <div class="ss-card stat-card">
+          <div class="ss-stat-number">48</div>
+          <div class="ss-stat-label">Total Products</div>
+        </div>
+        <div class="ss-card stat-card">
+          <div class="ss-stat-number">42</div>
+          <div class="ss-stat-label">In Stock</div>
+        </div>
+        <div class="ss-card stat-card">
+          <div class="ss-stat-number">6</div>
+          <div class="ss-stat-label">Low Stock</div>
+        </div>
+        <div class="ss-card stat-card">
+          <div class="ss-stat-number">0</div>
+          <div class="ss-stat-label">Out of Stock</div>
+        </div>
+      </div>
+
+      <section aria-labelledby="catalogue">
+        <div class="ss-toolbar">
+          <h2 id="catalogue" class="section-heading">Product Catalogue</h2>
+          <div class="ss-actions">
+            <select class="ss-select" aria-label="Filter by category">
+              <option value="">All Categories</option>
+              <option>Running</option>
+              <option>Football</option>
+              <option>Basketball</option>
+              <option>Tennis</option>
+              <option>Gym & Fitness</option>
+              <option>Apparel</option>
+              <option>Accessories</option>
+            </select>
+          </div>
+        </div>
+        <div class="ss-card">
+          <div class="product-list">
+            <div class="product-item">
+              <div class="product-header">
+                <div>
+                  <div class="product-sku">RUN-001</div>
+                  <div class="product-name">Velocity Run Shoe</div>
+                </div>
+                <span class="status-badge delivered">In stock</span>
+              </div>
+              <div class="product-details">
+                <div class="product-detail">
+                  <span class="detail-label">Category</span>
+                  <span class="detail-value">Running</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Price</span>
+                  <span class="detail-value">£89.99</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Stock</span>
+                  <span class="detail-value">42</span>
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="ss-button ss-button-ghost" type="button">Edit</button>
+                <button class="ss-button ss-button-ghost cart-item-remove" type="button">Delete</button>
+              </div>
+            </div>
+
+            <div class="product-item">
+              <div class="product-header">
+                <div>
+                  <div class="product-sku">FB-005</div>
+                  <div class="product-name">GripX Football</div>
+                </div>
+                <span class="status-badge delivered">In stock</span>
+              </div>
+              <div class="product-details">
+                <div class="product-detail">
+                  <span class="detail-label">Category</span>
+                  <span class="detail-value">Football</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Price</span>
+                  <span class="detail-value">£24.99</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Stock</span>
+                  <span class="detail-value">120</span>
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="ss-button ss-button-ghost" type="button">Edit</button>
+                <button class="ss-button ss-button-ghost cart-item-remove" type="button">Delete</button>
+              </div>
+            </div>
+
+            <div class="product-item">
+              <div class="product-header">
+                <div>
+                  <div class="product-sku">TEN-012</div>
+                  <div class="product-name">CourtMaster Racket</div>
+                </div>
+                <span class="status-badge processing">Low stock</span>
+              </div>
+              <div class="product-details">
+                <div class="product-detail">
+                  <span class="detail-label">Category</span>
+                  <span class="detail-value">Tennis</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Price</span>
+                  <span class="detail-value">£129.00</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Stock</span>
+                  <span class="detail-value">8</span>
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="ss-button ss-button-ghost" type="button">Edit</button>
+                <button class="ss-button ss-button-ghost cart-item-remove" type="button">Delete</button>
+              </div>
+            </div>
+
+            <div class="product-item">
+              <div class="product-header">
+                <div>
+                  <div class="product-sku">APP-203</div>
+                  <div class="product-name">FlexFit Hoodie</div>
+                </div>
+                <span class="status-badge delivered">In stock</span>
+              </div>
+              <div class="product-details">
+                <div class="product-detail">
+                  <span class="detail-label">Category</span>
+                  <span class="detail-value">Apparel</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Price</span>
+                  <span class="detail-value">£49.00</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Stock</span>
+                  <span class="detail-value">65</span>
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="ss-button ss-button-ghost" type="button">Edit</button>
+                <button class="ss-button ss-button-ghost cart-item-remove" type="button">Delete</button>
+              </div>
+            </div>
+
+            <div class="product-item">
+              <div class="product-header">
+                <div>
+                  <div class="product-sku">GYM-045</div>
+                  <div class="product-name">Training Dumbbells Set</div>
+                </div>
+                <span class="status-badge delivered">In stock</span>
+              </div>
+              <div class="product-details">
+                <div class="product-detail">
+                  <span class="detail-label">Category</span>
+                  <span class="detail-value">Gym & Fitness</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Price</span>
+                  <span class="detail-value">£179.00</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Stock</span>
+                  <span class="detail-value">15</span>
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="ss-button ss-button-ghost" type="button">Edit</button>
+                <button class="ss-button ss-button-ghost cart-item-remove" type="button">Delete</button>
+              </div>
+            </div>
+
+            <div class="product-item">
+              <div class="product-header">
+                <div>
+                  <div class="product-sku">BAS-008</div>
+                  <div class="product-name">ProDunk Basketball</div>
+                </div>
+                <span class="status-badge delivered">In stock</span>
+              </div>
+              <div class="product-details">
+                <div class="product-detail">
+                  <span class="detail-label">Category</span>
+                  <span class="detail-value">Basketball</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Price</span>
+                  <span class="detail-value">£34.99</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Stock</span>
+                  <span class="detail-value">88</span>
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="ss-button ss-button-ghost" type="button">Edit</button>
+                <button class="ss-button ss-button-ghost cart-item-remove" type="button">Delete</button>
+              </div>
+            </div>
+
+            <div class="product-item">
+              <div class="product-header">
+                <div>
+                  <div class="product-sku">ACC-112</div>
+                  <div class="product-name">Sports Water Bottle</div>
+                </div>
+                <span class="status-badge processing">Low stock</span>
+              </div>
+              <div class="product-details">
+                <div class="product-detail">
+                  <span class="detail-label">Category</span>
+                  <span class="detail-value">Accessories</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Price</span>
+                  <span class="detail-value">£19.99</span>
+                </div>
+                <div class="product-detail">
+                  <span class="detail-label">Stock</span>
+                  <span class="detail-value">5</span>
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="ss-button ss-button-ghost" type="button">Edit</button>
+                <button class="ss-button ss-button-ghost cart-item-remove" type="button">Delete</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ss-pagination">
+          <a class="ss-button ss-button-ghost" href="#">Previous</a>
+          <a class="ss-button ss-button-primary" href="#" aria-current="page">1</a>
+          <a class="ss-button" href="#">2</a>
+          <a class="ss-button" href="#">3</a>
+          <a class="ss-button ss-button-ghost" href="#">Next</a>
+        </div>
+      </section>
+
+      <section class="ss-card" aria-labelledby="add-product">
+        <div class="info-body">
+          <h2 id="add-product" class="form-title">Add / Update Product</h2>
+          <form class="ss-form">
+            <div class="ss-form-row ss-form-row-3">
+              <div class="form-field">
+                <label class="ss-label" for="sku">SKU *</label>
+                <input id="sku" class="ss-input" type="text" placeholder="RUN-001" required>
+              </div>
+              <div class="form-field">
+                <label class="ss-label" for="name">Product Name *</label>
+                <input id="name" class="ss-input" type="text" placeholder="Velocity Run Shoe" required>
+              </div>
+              <div class="form-field">
+                <label class="ss-label" for="category">Category *</label>
+                <select id="category" class="ss-select" required>
+                  <option value="">Select category</option>
+                  <option>Running</option>
+                  <option>Football</option>
+                  <option>Basketball</option>
+                  <option>Tennis</option>
+                  <option>Gym & Fitness</option>
+                  <option>Apparel</option>
+                  <option>Accessories</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="ss-form-row ss-form-row-3">
+              <div class="form-field">
+                <label class="ss-label" for="price">Price (£) *</label>
+                <input id="price" class="ss-input" type="number" min="0" step="0.01" placeholder="89.99" required>
+              </div>
+              <div class="form-field">
+                <label class="ss-label" for="cost">Cost Price (£)</label>
+                <input id="cost" class="ss-input" type="number" min="0" step="0.01" placeholder="45.00">
+              </div>
+              <div class="form-field">
+                <label class="ss-label" for="stock">Stock Quantity *</label>
+                <input id="stock" class="ss-input" type="number" min="0" step="1" placeholder="42" required>
+              </div>
+            </div>
+
+            <div class="ss-form-row ss-form-row-2">
+              <div class="form-field">
+                <label class="ss-label" for="status">Availability *</label>
+                <select id="status" class="ss-select" required>
+                  <option>In stock</option>
+                  <option>Low stock</option>
+                  <option>Out of stock</option>
+                  <option>Discontinued</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label class="ss-label" for="brand">Brand</label>
+                <input id="brand" class="ss-input" type="text" placeholder="Nike">
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label class="ss-label" for="desc">Product Description</label>
+              <textarea id="desc" class="ss-textarea" placeholder="Enter detailed product description..."
+                rows="4"></textarea>
+            </div>
+
+            <div class="form-field">
+              <label class="ss-label" for="image">Product Image URL</label>
+              <input id="image" class="ss-input" type="url" placeholder="https://example.com/image.jpg">
+            </div>
+
+            <div class="ss-actions">
+              <button class="ss-button ss-button-ghost" type="button">Clear Form</button>
+              <button class="ss-button ss-button-primary" type="submit">Save Product</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="ss-footer">
+    <div class="ss-container ss-footer-inner">
+      <p class="ss-text-muted">© 2025 Sports Store. Admin Panel</p>
+      <nav class="ss-nav" aria-label="Footer">
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+
+</html>

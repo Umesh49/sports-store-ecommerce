@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sports Store | Checkout</title>
+  <link rel="stylesheet" href="./styles/theme.css">
+</head>
+
+<body>
+  <header class="ss-header">
+    <div class="ss-container ss-header-inner">
+      <a class="ss-logo" href="index.html">
+        <span class="ss-logo-mark" aria-hidden="true">SS</span>
+        <span>Sports Store</span>
+      </a>
+      <nav class="ss-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="orders.html">Orders</a>
+        <a href="profile.html">Profile</a>
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ss-container ss-section">
+    <div class="stack-lg">
+      <div class="page-header">
+        <div class="header-content">
+          <h1 class="page-title">Checkout</h1>
+          <p class="ss-text-muted">Complete your order securely. All payment information is encrypted.</p>
+        </div>
+      </div>
+
+      <div class="ss-grid ss-grid-2">
+        <form class="stack-lg" aria-label="Checkout form">
+          <section class="ss-card">
+            <div class="info-body">
+              <h2 class="form-title">Contact Information</h2>
+              <div class="ss-form">
+                <div class="form-field">
+                  <label class="ss-label" for="email">Email address *</label>
+                  <input id="email" class="ss-input" type="email" placeholder="john.smith@example.com" required>
+                </div>
+                <div class="form-field">
+                  <label class="ss-label" for="phone">Phone number *</label>
+                  <input id="phone" class="ss-input" type="tel" placeholder="+44 20 1234 5678" required>
+                </div>
+                <div class="form-field">
+                  <label class="ss-label" for="savedAddress">Select saved address</label>
+                  <select id="savedAddress" class="ss-select">
+                    <option value="">Choose an address or enter new</option>
+                    <option value="1">Home - 123 Main Street, London, SW1A 1AA</option>
+                    <option value="2">Work - 456 Business Road, Manchester, M1 1AD</option>
+                    <option value="3">Other - 789 Park Avenue, Birmingham, B1 1BB</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="ss-card">
+            <div class="info-body">
+              <h2 class="form-title">Shipping Method</h2>
+              <div class="stack-sm">
+                <label class="ss-card shipping-option">
+                  <div class="shipping-option-content">
+                    <div class="shipping-option-info">
+                      <input type="radio" name="shipping" value="standard" checked>
+                      <strong>Standard Shipping</strong>
+                      <p class="ss-text-muted shipping-option-time">5-7 business days</p>
+                    </div>
+                    <strong>£4.99</strong>
+                  </div>
+                </label>
+                <label class="ss-card shipping-option">
+                  <div class="shipping-option-content">
+                    <div class="shipping-option-info">
+                      <input type="radio" name="shipping" value="express">
+                      <strong>Express Shipping</strong>
+                      <p class="ss-text-muted shipping-option-time">2-3 business days</p>
+                    </div>
+                    <strong>£9.99</strong>
+                  </div>
+                </label>
+                <label class="ss-card shipping-option">
+                  <div class="shipping-option-content">
+                    <div class="shipping-option-info">
+                      <input type="radio" name="shipping" value="next-day">
+                      <strong>Next Day Delivery</strong>
+                      <p class="ss-text-muted shipping-option-time">Order by 3 PM</p>
+                    </div>
+                    <strong>£14.99</strong>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </section>
+        </form>
+
+        <aside class="contact-sidebar">
+          <div class="ss-card" aria-label="Order summary">
+            <div class="sidebar-card">
+              <h2 class="sidebar-title">Order Summary</h2>
+              <div class="stack">
+                <div class="stack-sm">
+                  <div class="spread">
+                    <span>Velocity Run Shoe × 1</span>
+                    <strong>£89.99</strong>
+                  </div>
+                  <div class="spread">
+                    <span>GripX Football × 2</span>
+                    <strong>£49.98</strong>
+                  </div>
+                  <div class="spread">
+                    <span>Sports Water Bottle × 1</span>
+                    <strong>£19.99</strong>
+                  </div>
+                </div>
+
+                <hr class="divider">
+
+                <div class="stack-sm">
+                  <div class="spread">
+                    <span>Subtotal (3 items)</span>
+                    <span>£159.96</span>
+                  </div>
+                  <div class="spread">
+                    <span>Shipping</span>
+                    <span>£4.99</span>
+                  </div>
+                  <div class="spread">
+                    <span>Tax (VAT 20%)</span>
+                    <span>£31.99</span>
+                  </div>
+                </div>
+
+                <hr class="divider">
+
+                <div class="spread">
+                  <strong class="ss-text-lg">Total</strong>
+                  <strong class="product-price">£196.94</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+          <section class="ss-card">
+            <div class="info-body">
+              <h2 class="form-title">Payment Information</h2>
+              <div class="ss-form">
+                <div class="form-field">
+                  <label class="ss-label" for="card">Card number</label>
+                  <input id="card" class="ss-input" type="text" placeholder="1234 5678 9012 3456" maxlength="19">
+                </div>
+                <div class="form-row-split">
+                  <div class="form-field">
+                    <label class="ss-label" for="exp">Expiry date</label>
+                    <input id="exp" class="ss-input" type="text" placeholder="MM / YY" maxlength="7">
+                  </div>
+                  <div class="form-field">
+                    <label class="ss-label" for="cvv">CVV</label>
+                    <input id="cvv" class="ss-input" type="text" placeholder="123" maxlength="4">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </div>
+
+    <div class="ss-card">
+      <div class="ss-card-body">
+        <div class="spread">
+          <a class="ss-button ss-button-ghost" href="cart.html">Back to Cart</a>
+          <a class="ss-button ss-button-primary" href="order-confirmation.html">Place Order</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="ss-footer">
+    <div class="ss-container ss-footer-inner">
+      <p class="ss-text-muted">© 2025 Sports Store. No orders will be processed.</p>
+      <nav class="ss-nav" aria-label="Footer">
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+
+</html>

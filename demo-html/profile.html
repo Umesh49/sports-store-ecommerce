@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sports Store · Profile</title>
+  <link rel="stylesheet" href="styles/theme.css" />
+</head>
+<body>
+  <header class="ss-header">
+    <div class="ss-container ss-header-inner">
+      <a class="ss-logo" href="index.html">
+        <span class="ss-logo-mark" aria-hidden="true">SS</span>
+        <span>Sports Store</span>
+      </a>
+      <nav class="ss-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="orders.html">Orders</a>
+        <a href="profile.html" aria-current="page">Profile</a>
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+      <div class="ss-header-actions">
+        <a class="ss-button ss-button-ghost" href="login.html">Logout</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="ss-section">
+    <div class="ss-container stack-lg">
+      <div class="page-header">
+        <h1 class="page-title">My Profile</h1>
+        <p class="ss-text-muted">Manage your account information and preferences</p>
+      </div>
+
+      <div class="ss-grid ss-grid-2">
+        <section class="ss-card">
+          <div class="info-body">
+            <h2 class="form-title">Personal Information</h2>
+            <form class="ss-form" action="#" method="post">
+              <div class="form-row-split">
+                <div class="form-field">
+                  <label class="ss-label" for="firstName">First name</label>
+                  <input id="firstName" class="ss-input" type="text" value="Jane" required />
+                </div>
+                <div class="form-field">
+                  <label class="ss-label" for="lastName">Last name</label>
+                  <input id="lastName" class="ss-input" type="text" value="Doe" required />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label class="ss-label" for="pemail">Email address</label>
+                <input id="pemail" class="ss-input" type="email" value="jane.doe@example.com" required />
+              </div>
+
+              <div class="form-field">
+                <label class="ss-label" for="phone">Phone number</label>
+                <input id="phone" class="ss-input" type="tel" value="+44 20 1234 5678" />
+              </div>
+
+              <div class="form-field">
+                <label class="ss-label" for="dob">Date of birth</label>
+                <input id="dob" class="ss-input" type="date" value="1990-05-15" />
+              </div>
+
+              <button class="ss-button ss-button-primary" type="submit">Save Changes</button>
+            </form>
+          </div>
+        </section>
+
+        <div class="stack">
+          <section class="ss-card">
+            <div class="info-body">
+              <h2 class="form-title">Change Password</h2>
+              <form class="ss-form" action="#" method="post">
+                <div class="form-field">
+                  <label class="ss-label" for="currentPassword">Current password</label>
+                  <input id="currentPassword" class="ss-input" type="password" required />
+                </div>
+
+                <div class="form-field">
+                  <label class="ss-label" for="newPassword">New password</label>
+                  <input id="newPassword" class="ss-input" type="password" minlength="8" required />
+                </div>
+
+                <div class="form-field">
+                  <label class="ss-label" for="confirmPassword">Confirm new password</label>
+                  <input id="confirmPassword" class="ss-input" type="password" minlength="8" required />
+                </div>
+
+                <button class="ss-button ss-button-primary" type="submit">Update Password</button>
+              </form>
+            </div>
+          </section>
+
+        </div>
+      </div>
+
+      <section class="ss-card">
+        <div class="info-body">
+          <div class="ss-toolbar">
+            <h2 class="sidebar-title">Saved Addresses</h2>
+            <button class="ss-button ss-button-primary">Add New Address</button>
+          </div>
+
+          <div class="ss-grid ss-grid-3">
+            <div class="ss-card" style="margin: 0;">
+              <div class="ss-card-body">
+                <div class="spread" style="margin-bottom: var(--space-2);">
+                  <strong>Home</strong>
+                  <span class="stock-badge" style="font-size: .75rem;">Default</span>
+                </div>
+                <p class="ss-text-muted" style="line-height: 1.6;">
+                  Jane Doe<br>
+                  123 Main Street, Apt 4B<br>
+                  London, SW1A 1AA<br>
+                  United Kingdom<br>
+                  +44 20 1234 5678
+                </p>
+                <div class="ss-actions" style="margin-top: var(--space-3);">
+                  <button class="ss-button ss-button-ghost">Edit</button>
+                  <button class="ss-button ss-button-ghost">Remove</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="ss-card" style="margin: 0;">
+              <div class="ss-card-body">
+                <div style="margin-bottom: var(--space-2);">
+                  <strong>Work</strong>
+                </div>
+                <p class="ss-text-muted" style="line-height: 1.6;">
+                  Jane Doe<br>
+                  456 Business Park<br>
+                  London, EC1A 1BB<br>
+                  United Kingdom<br>
+                  +44 20 9876 5432
+                </p>
+                <div class="ss-actions" style="margin-top: var(--space-3);">
+                  <button class="ss-button ss-button-ghost">Edit</button>
+                  <button class="ss-button ss-button-ghost">Remove</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="ss-card" style="margin: 0; border: 2px dashed var(--border); background: var(--bg);">
+              <div class="ss-card-body" style="text-align: center; padding: var(--space-4);">
+                <div style="font-size: 2rem; margin-bottom: var(--space-2); opacity: 0.3;">+</div>
+                <strong>Add New Address</strong>
+                <p class="ss-text-muted" style="font-size: .9rem; margin-top: .5rem;">Save another delivery location</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="ss-footer">
+    <div class="ss-container ss-footer-inner">
+      <p class="ss-text-muted">© 2025 Sports Store.</p>
+      <nav class="ss-nav" aria-label="Footer">
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

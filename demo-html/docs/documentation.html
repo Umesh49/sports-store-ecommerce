@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+   Coursework Part-1 documentation per brief 
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sports Store | Documentation</title>
+  <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+  <main class="container section">
+    <h1>Sports Store — Part 1 Documentation</h1>
+
+    <section aria-labelledby="research">
+      <h2 id="research">1) Competitive Research (≈500 words max)</h2>
+      <p><strong>Sites reviewed:</strong> <a href="https://www.sportsdirect.com" target="_blank" rel="noopener">Sports Direct</a>, <a href="https://www.decathlon.co.uk" target="_blank" rel="noopener">Decathlon</a>, <a href="https://www.jdsports.co.uk" target="_blank" rel="noopener">JD Sports</a></p>
+      <p><strong>Sports Direct:</strong> Clear category depth and prominent promotions on the homepage. The mega-menu exposes breadth effectively, but density and frequent banners can feel cluttered on smaller screens. Product cards surface price and savings clearly; however, filter controls can be visually secondary, making refinement slower. Checkout steps are linear and familiar, though account prompts occasionally interrupt flow.</p>
+      <p><strong>Decathlon:</strong> Strong utilitarian design with generous white space and clear hierarchy. Filters are well-structured (sport, gender, price, rating), and comparison feels straightforward. Product pages emphasise technical details and stock availability by store—excellent for decision confidence. Visual design is functional rather than aspirational; some users may find it plain.</p>
+      <p><strong>JD Sports:</strong> Fashion-forward aesthetic with impactful imagery and trend-led curation. Navigation is simple, but the emphasis on campaigns can push utility elements (filters, specs) lower on the page. Product pages lead with visuals and lifestyle context, great for engagement. On mobile, sticky elements (promo bars, CTAs) can stack and reduce viewport space.</p>
+      <p><strong>Key takeaways influencing the prototype:</strong> adopt a clean, mobile-first layout (Decathlon), keep filters visible and structured; ensure product cards show core details (name, price, availability); maintain aspirational but not overwhelming visuals (balance between JD’s energy and Decathlon’s clarity); and design a predictable checkout journey with minimal interruptions (Sports Direct’s linear flow).</p>
+    </section>
+
+    <section aria-labelledby="criteria">
+      <h2 id="criteria">2) Appearance Evaluation Criteria (10)</h2>
+      <ol>
+        <li><strong>Consistent spacing scale:</strong> predictable rhythm improves scanability across pages.</li>
+        <li><strong>Readable typography (≥16px, 1.5 line-height):</strong> reduces cognitive load and fatigue.</li>
+        <li><strong>Clear visual hierarchy (headings, weight, contrast):</strong> helps users find primary actions fast.</li>
+        <li><strong>Accessible contrast (WCAG AA):</strong> ensures legibility for all users and environments.</li>
+        <li><strong>Distinct primary action style:</strong> primary buttons look different from secondary controls.</li>
+        <li><strong>Uniform card patterns for products:</strong> consistency increases recognition and speed.</li>
+        <li><strong>Visible filters with grouping:</strong> exposed refinement increases discoverability and control.</li>
+        <li><strong>Responsive grid behaviour:</strong> graceful reflow from 1→2→3→4 columns on breakpoints.</li>
+        <li><strong>Persistent header and clear breadcrumbs:</strong> maintain orientation and reduce backtracking.</li>
+        <li><strong>Whitespace around dense blocks:</strong> lowers perceived complexity and error risk.</li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="metrics">
+      <h2 id="metrics">3) Success Metrics (5, measurable)</h2>
+      <ol>
+        <li><strong>Search-to-product click-through rate:</strong> ≥30% of searches result in a product click.</li>
+        <li><strong>Filter usage rate:</strong> ≥40% of listing sessions apply at least one filter.</li>
+        <li><strong>Add-to-cart rate:</strong> ≥8% of product detail page sessions add an item.</li>
+        <li><strong>Checkout completion rate:</strong> ≥60% of carts proceed through all mock steps.</li>
+        <li><strong>Mobile bounce rate:</strong> ≤35% on landing and category pages.</li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="proto">
+      <h2 id="proto">4) Prototype Notes</h2>
+      <ul>
+        <li><strong>Pages:</strong> Home, Products, Product, Cart, Checkout (mock), Login, Register, Admin.</li>
+        <li><strong>Structure:</strong> Semantic HTML5, shared CSS tokens, responsive grid.</li>
+        <li><strong>Forms:</strong> Login, Register, Product variants, Cart qty update, Admin product form.</li>
+        <li><strong>Non-functional:</strong> All flows are static; no server-side or payment integration.</li>
+        <li><strong>Enhancement plan (PHP later):</strong> replace static lists with dynamic catalogue, sessions for cart, auth for customers/admins, CRUD endpoints for admin.</li>
+      </ul>
+      <p class="alert">This deliverable is a horizontal prototype: looks real, non-functional.</p>
+    </section>
+  </main>
+</body>
+</html>

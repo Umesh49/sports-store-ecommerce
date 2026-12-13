@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sports Store | Login</title>
+  <link rel="stylesheet" href="./styles/theme.css">
+</head>
+<body>
+  <header class="ss-header" role="banner">
+    <div class="ss-container ss-header-inner">
+      <a class="ss-logo" href="index.html">
+        <span class="ss-logo-mark" aria-hidden="true">SS</span>
+        <span>Sports Store</span>
+      </a>
+      <nav class="ss-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <div class="ss-header-actions">
+        <a class="ss-button ss-button-ghost" href="login.html">Login</a>
+        <a class="ss-button ss-button-primary" href="register.html">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="ss-container ss-section">
+    <div class="login-container">
+      <div class="ss-card">
+        <div class="ss-card-body register-card-body">
+          <div class="login-header">
+            <h1 class="page-title">Welcome Back</h1>
+            <p class="ss-text-muted">Sign in to your account to continue</p>
+          </div>
+
+          <form action="#" method="post" class="ss-form">
+            <div class="ss-form-row">
+              <label class="ss-label" for="email">Email address</label>
+              <input id="email" class="ss-input" type="email" placeholder="you@example.com" required autocomplete="email">
+            </div>
+
+            <div class="ss-form-row">
+              <label class="ss-label" for="password">Password</label>
+              <input id="password" class="ss-input" type="password" placeholder="Enter your password" required autocomplete="current-password" minlength="8">
+            </div>
+
+            <div class="login-options">
+              <label class="ss-checkbox-label-center">
+                <input type="checkbox" name="remember"> 
+                <span>Remember me</span>
+              </label>
+              <a href="#" class="forgot-link">Forgot password?</a>
+            </div>
+
+            <button class="ss-button ss-button-primary ss-button-full" type="submit">
+              Sign in
+            </button>
+          </form>
+
+          <hr class="ss-divider">
+
+          <p class="ss-text-muted auth-footer-text">
+            Don't have an account? <a href="register.html" class="auth-link">Create one now</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="ss-footer">
+    <div class="ss-container ss-footer-inner">
+      <p class="ss-text-muted">© 2025 Sports Store.</p>
+      <nav class="ss-nav" aria-label="Footer">
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
